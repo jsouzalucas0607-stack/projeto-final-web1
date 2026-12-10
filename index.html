@@ -1,92 +1,206 @@
-<!-- =====================================================
-     PROJETO: LANDING PAGE · Programação Web (tópicos 1 a 25)
-     Siga o roteiro da aula. Cada "FAÇA AQUI" é uma etapa.
-     ===================================================== -->
-
-<!-- ETAPA 1 · Tópico 6: escreva o Doctype na linha abaixo -->
-
-
+<!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <!-- ETAPA 1 · Tópico 6: FAÇA AQUI
-         1) meta charset UTF-8
-         2) meta viewport (para o celular - tópico 21)
-         3) meta description com uma frase sobre o seu negócio
-         4) title: "NomeDoNegócio | o que ele faz"            -->
-
-
-    <!-- ETAPA 6 · Tópico 20: link do Google Fonts (cole aqui) -->
-
-
-    <!-- ETAPA 5 · Tópico 15: ligue o CSS externo css/style.css -->
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexora Tech - Soluções Tecnológicas Inovadoras para o seu negócio">
+  <title>Nexora Tech | Soluções Tecnológicas Inovadoras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/logo.svg">
 </head>
-
 <body>
 
-    <!-- ETAPA 2 · CABEÇALHO (tópicos 10 e 11)
-         <header id="topo" class="cabecalho">
-           - um link para #topo com o logo (img/logo.svg + alt) e o nome
-           - um <nav class="menu"> com uma <ul> de 4 links âncora:
-             #sobre  #servicos  #precos  #contato
-    -->
+  <!-- CABEÇALHO -->
+  <header id="topo" class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="#topo" class="marca">
+        <img src="img/logo.svg" alt="Logo Nexora Tech">
+        Nexora Tech
+      </a>
+      <nav class="menu">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#precos">Preços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-conteudo">
+      <div class="hero-texto">
+        <h1>Soluções Tecnológicas Inovadoras para o seu Negócio</h1>
+        <p>
+          A Nexora Tech ajuda empresas a <strong>crescer com tecnologia</strong> de forma 
+          <em>simples, segura e eficiente</em>.
+        </p>
+        <a href="#contato" class="botao">Solicitar Orçamento</a>
+      </div>
+      <div class="hero-imagem">
+        <img src="img/hero.svg" alt="Ilustração de soluções tecnológicas da Nexora Tech">
+      </div>
+    </div>
+  </section>
 
-    <main>
+  <!-- SOBRE -->
+  <section id="sobre" class="secao">
+    <div class="container">
+      <h2>Sobre a Nexora Tech</h2>
+      <p>
+        Somos uma empresa focada em entregar soluções tecnológicas claras e eficientes, 
+        ajudando negócios a evoluírem com tecnologia de forma prática e sem complicação.
+      </p>
+      <h3>Como funciona o nosso atendimento</h3>
+      <ol>
+        <li>Você envia o pedido de orçamento pelo formulário</li>
+        <li>Analisamos a sua necessidade e agendamos uma conversa</li>
+        <li>Apresentamos a proposta e o escopo do projeto</li>
+        <li>Após aprovação, iniciamos o desenvolvimento com acompanhamento</li>
+      </ol>
+    </div>
+  </section>
 
-        <!-- ETAPA 2 · HERO (tópicos 8, 9 e 11)
-             <section class="hero">
-               - UM único <h1> com a frase principal do negócio
-               - um <p> usando <strong> e <em>
-               - um link com class="botao" apontando para #contato
-               - a imagem img/hero.svg com alt
-        -->
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="secao secao-clara">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="img/icone-web.svg" alt="Ícone de desenvolvimento web">
+          <h3>Desenvolvimento Web e Aplicativos</h3>
+          <ul>
+            <li>Sites institucionais e landing pages</li>
+            <li>E-commerce e sistemas sob medida</li>
+            <li>Aplicativos mobile</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="img/icone-consultoria.svg" alt="Ícone de consultoria">
+          <h3>Consultoria e Transformação Digital</h3>
+          <ul>
+            <li>Diagnóstico de processos</li>
+            <li>Implantação de sistemas</li>
+            <li>Treinamento de equipes</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="img/icone-cloud.svg" alt="Ícone de infraestrutura">
+          <h3>Infraestrutura, Cloud e Segurança</h3>
+          <ul>
+            <li>Hospedagem e migração para nuvem</li>
+            <li>Backup e proteção de dados</li>
+            <li>Suporte técnico contínuo</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <!-- PREÇOS (TABELA) -->
+  <section id="precos" class="secao">
+    <div class="container">
+      <h2>Nossos Preços</h2>
+      <table class="tabela-precos">
+        <thead>
+          <tr>
+            <th>Serviço</th>
+            <th>Prazo</th>
+            <th>Preço</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Starter</td>
+            <td>7 dias</td>
+            <td>R$ 1.490</td>
+          </tr>
+          <tr>
+            <td>Business</td>
+            <td>15 dias</td>
+            <td>R$ 2.990</td>
+          </tr>
+          <tr>
+            <td>Premium</td>
+            <td>30 dias</td>
+            <td>R$ 4.900</td>
+          </tr>
+          <tr>
+            <td>Mensal</td>
+            <td>Contínuo</td>
+            <td>R$ 890/mês</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Desconto de 10% no pagamento via Pix</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
 
-        <!-- ETAPA 2 · SOBRE (tópico 9)
-             <section id="sobre" class="secao">
-               - <h2>, um <p> e um <h3>
-               - uma lista ORDENADA (<ol>) com 4 passos do atendimento
-        -->
+  <!-- CONTATO -->
+  <section id="contato" class="secao secao-clara">
+    <div class="container">
+      <h2>Entre em Contato</h2>
+      <form class="formulario">
+        <fieldset>
+          <legend>Dados pessoais</legend>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required>
 
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
 
-        <!-- ETAPA 3 · SERVIÇOS (tópicos 9 e 11)
-             <section id="servicos" class="secao secao-clara">
-               - <h2>
-               - uma <div class="cards"> com 3 <article class="card">
-                 cada card: ícone (img), <h3> e uma <ul> com 3 itens
-        -->
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" name="senha">
+        </fieldset>
 
+        <fieldset>
+          <legend>Sobre o projeto</legend>
+          <label for="servico">Serviço desejado</label>
+          <select id="servico" name="servico">
+            <option value="web">Desenvolvimento Web</option>
+            <option value="consultoria">Consultoria</option>
+            <option value="cloud">Cloud e Segurança</option>
+          </select>
 
-        <!-- ETAPA 3 · PREÇOS (tópico 12)
-             <section id="precos" class="secao">
-               - <h2> e uma <table class="tabela">
-               - <thead> com 3 colunas: Serviço | Prazo | Preço
-               - <tbody> com pelo menos 4 linhas
-               - <tfoot> com UMA célula usando colspan="3"
-        -->
+          <p>Como prefere ser contatado?</p>
+          <label>
+            <input type="radio" name="contato" value="email" checked> E-mail
+          </label>
+          <label>
+            <input type="radio" name="contato" value="whatsapp"> WhatsApp
+          </label>
 
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+        </fieldset>
 
-        <!-- ETAPA 4 · CONTATO (tópico 14)
-             <section id="contato" class="secao secao-clara">
-               - <form class="formulario"> com DOIS <fieldset> + <legend>
-               - fieldset 1: nome (text), e-mail (email), senha (password)
-               - fieldset 2: <select> com 3 opções, 2 radios, <textarea>
-               - todo campo com <label for="..."> ligado ao id
-               - botões submit e reset
-        -->
+        <button type="submit" class="botao">Enviar</button>
+        <button type="reset" class="botao botao-secundario">Limpar</button>
+      </form>
+    </div>
+  </section>
 
-    </main>
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2026 Lucas Souza. Todos os direitos reservados.</p>
+      <p>
+        <a href="mailto:contato@nexoratech.com">Mande um e-mail</a> · 
+        <a href="https://github.com/seuusuario" target="_blank">GitHub</a> · 
+        <a href="#topo">Voltar ao topo</a>
+      </p>
+    </div>
+  </footer>
 
-    <!-- ETAPA 4 · RODAPÉ (tópico 10)
-         <footer class="rodape">: ano, SEU NOME, link mailto:,
-         link para o seu GitHub (target="_blank") e link #topo
-    -->
-
-
-    <!-- ETAPA 8 · Tópico 22: ligue o js/script.js aqui (final do body) -->
-
+  <script src="js/script.js"></script>
 </body>
-
 </html>
