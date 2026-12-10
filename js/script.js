@@ -1,34 +1,71 @@
-// =========================================================
-// JavaScript da landing page (tópicos 22 a 25)
-// Veja o resultado em: F12 > aba Console
-// =========================================================
+// Tópico 23 - Variáveis e tipos
+const nomeEmpresa = "Nexora Tech";
+let anoFundacao = 2024;
+let orcamentoGratis = true;
 
-// ETAPA 8 · Tópico 22
-// Escreva um console.log dizendo que o JS está funcionando.
+console.log("Nome da empresa:", nomeEmpresa);
+console.log("Tipo do orçamento grátis:", typeof orcamentoGratis);
 
+// Tópico 24 - Operadores
+let anoAtual = new Date().getFullYear();
+let anosDeMercado = anoAtual - anoFundacao;
+console.log("Anos de mercado:", anosDeMercado);
 
-// ETAPA 8 · Tópico 23: variáveis e tipos
-// Crie: const nomeEmpresa (string), let anoFundacao e let anoAtual (number),
-// let orcamentoGratis (boolean). Mostre no Console o typeof de uma delas.
+let valorServico = 1490;
+let descontoPix = valorServico * 0.10;
+let precoComDesconto = valorServico - descontoPix;
+console.log("Preço com 10% de desconto no Pix:", precoComDesconto);
 
+let clienteVip = false;
+let ganhaBrinde = valorServico >= 100 || clienteVip;
+console.log("Ganha brinde?", ganhaBrinde);
 
-// ETAPA 8 · Tópico 24: operadores
-// 1) Calcule os anos de mercado (anoAtual - anoFundacao) e mostre.
-// 2) Calcule o preço de um serviço com 10% de desconto no Pix.
-// 3) Crie ganhaBrinde = valorServico >= 100 || clienteVip  e mostre.
+// Tópico 25 - if / else
+let hora = new Date().getHours();
+let saudacao = "";
 
+if (hora < 12) {
+  saudacao = "Bom dia";
+} else if (hora < 18) {
+  saudacao = "Boa tarde";
+} else {
+  saudacao = "Boa noite";
+}
 
-// ETAPA 8 · Tópico 25: if / else if / else
-// let hora = new Date().getHours();   // hora do relógio (0 a 23)
-// Monte a saudação: antes de 12 "Bom dia", antes de 18 "Boa tarde",
-// senão "Boa noite". Depois, use && para dizer se a loja está
-// ABERTA (das 9h às 18h) ou fechada.
+let lojaAberta = hora >= 9 && hora < 18;
+console.log("Loja aberta agora?", lojaAberta);
 
+// Tópico 25 - switch
+let diaSemana = new Date().getDay();
+let promocao = "";
 
-// ETAPA 8 · Tópico 25: switch
-// let diaSemana = new Date().getDay();  // 0 = domingo ... 6 = sábado
-// Crie uma promoção diferente para pelo menos 3 dias (case + break)
-// e um default. Mostre no Console.
+switch (diaSemana) {
+  case 0:
+    promocao = "Domingo: Frete grátis em pedidos acima de R$ 500";
+    break;
+  case 1:
+    promocao = "Segunda: 15% de desconto em consultoria";
+    break;
+  case 2:
+    promocao = "Terça: Análise de site gratuita";
+    break;
+  case 3:
+    promocao = "Quarta: 10% off em sites institucionais";
+    break;
+  case 4:
+    promocao = "Quinta: Suporte prioritário grátis no primeiro mês";
+    break;
+  case 5:
+    promocao = "Sexta: Combo site + e-commerce com desconto";
+    break;
+  case 6:
+    promocao = "Sábado: Atendimento especial via WhatsApp";
+    break;
+  default:
+    promocao = "Promoção especial do dia!";
+}
 
+console.log("Promoção de hoje:", promocao);
 
-// Por último: UM alert com a saudação, o nome da empresa e a promoção.
+// Alert final
+alert(saudacao + "! Bem-vindo à " + nomeEmpresa + ".\n" + promocao);
